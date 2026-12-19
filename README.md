@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://jwoadgrwhob.bektronix.top/)** |
+| **Direct link** | **[Link](https://cdupzmsfium.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://jwoadgrwhob.bektronix.top/)** in your browser
+1. Open **[Link](https://cdupzmsfium.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# AirParrot 3 on Windows — setup & troubleshooting
-
-**AirParrot-3-Install-Walkthrough**
-
-Notes for users who need AirParrot 3 running on Windows — especially when airparrot setup fails, updates break, or the app won't start.
-
----
 
 ## Get AirParrot 3 on Windows
 
